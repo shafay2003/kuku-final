@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { Music, Twitter, Facebook, Instagram } from 'lucide-react';
+import { ShoppingBag, Twitter, Facebook, Instagram } from 'lucide-react';
 import { Button } from './ui/button';
 
 export default function Footer() {
@@ -9,10 +9,10 @@ export default function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
           <div className="flex flex-col space-y-4">
             <Link href="/" className="flex items-center space-x-2">
-              <Music className="h-6 w-6 text-primary" />
-              <span className="font-bold text-lg">KukuStorefront</span>
+              <ShoppingBag className="h-6 w-6 text-primary" />
+              <span className="font-bold text-lg">KukuStore</span>
             </Link>
-            <p className="text-sm">Your one-stop shop for musical instruments and equipment.</p>
+            <p className="text-sm">Your one-stop shop for everything you need.</p>
             <div className="flex space-x-2">
               <Button variant="ghost" size="icon"><Twitter className="h-5 w-5" /></Button>
               <Button variant="ghost" size="icon"><Facebook className="h-5 w-5" /></Button>
@@ -22,10 +22,10 @@ export default function Footer() {
           <div>
             <h3 className="font-semibold mb-4">Shop</h3>
             <ul className="space-y-2 text-sm">
-              <li><Link href="#" className="hover:text-primary">Instruments</Link></li>
-              <li><Link href="#" className="hover:text-primary">Audio Equipment</Link></li>
-              <li><Link href="#" className="hover:text-primary">DJ Gear</Link></li>
-              <li><Link href="#" className="hover:text-primary">Accessories</Link></li>
+              <li><Link href="#" className="hover:text-primary">New Arrivals</Link></li>
+              <li><Link href="#" className="hover:text-primary">Best Sellers</Link></li>
+              <li><Link href="#" className="hover:text-primary">Kitchen</Link></li>
+              <li><Link href="#" className="hover:text-primary">Novelty</Link></li>
             </ul>
           </div>
           <div>
@@ -48,7 +48,7 @@ export default function Footer() {
           </div>
         </div>
         <div className="mt-8 border-t border-border pt-6 text-center text-sm">
-          <p>&copy; {new Date().getFullYear()} KukuStorefront. All rights reserved.</p>
+          <p>&copy; {new Date().getFullYear()} KukuStore. All rights reserved.</p>
         </div>
       </div>
     </footer>
