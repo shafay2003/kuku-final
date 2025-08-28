@@ -40,9 +40,9 @@ export default function Header() {
         </Link>
         <nav className="hidden md:flex items-center space-x-6 text-sm font-medium">
           <Link href="/" className="transition-colors hover:text-foreground/80 text-foreground/60">Home</Link>
-          <Link href="#" className="transition-colors hover:text-foreground/80 text-foreground/60">Shop</Link>
-          <Link href="#" className="transition-colors hover:text-foreground/80 text-foreground/60">About</Link>
-          <Link href="#" className="transition-colors hover:text-foreground/80 text-foreground/60">Contact</Link>
+          <Link href="/shop" className="transition-colors hover:text-foreground/80 text-foreground/60">Shop</Link>
+          <Link href="/about" className="transition-colors hover:text-foreground/80 text-foreground/60">About</Link>
+          <Link href="/contact" className="transition-colors hover:text-foreground/80 text-foreground/60">Contact</Link>
         </nav>
         <div className="flex flex-1 items-center justify-end space-x-4">
           <Link href="/wishlist">

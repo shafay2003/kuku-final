@@ -22,28 +22,28 @@ export default function Footer() {
           <div>
             <h3 className="font-semibold mb-4">Shop</h3>
             <ul className="space-y-2 text-sm">
-              <li><Link href="#" className="hover:text-primary">New Arrivals</Link></li>
-              <li><Link href="#" className="hover:text-primary">Best Sellers</Link></li>
-              <li><Link href="#" className="hover:text-primary">Kitchen</Link></li>
-              <li><Link href="#" className="hover:text-primary">Novelty</Link></li>
+              <li><Link href="/shop" className="hover:text-primary">New Arrivals</Link></li>
+              <li><Link href="/shop" className="hover:text-primary">Best Sellers</Link></li>
+              <li><Link href="/shop" className="hover:text-primary">Kitchen</Link></li>
+              <li><Link href="/shop" className="hover:text-primary">Novelty</Link></li>
             </ul>
           </div>
           <div>
             <h3 className="font-semibold mb-4">Support</h3>
             <ul className="space-y-2 text-sm">
-              <li><Link href="#" className="hover:text-primary">Contact Us</Link></li>
-              <li><Link href="#" className="hover:text-primary">FAQ</Link></li>
-              <li><Link href="#" className="hover:text-primary">Shipping & Returns</Link></li>
-              <li><Link href="#" className="hover:text-primary">Track Order</Link></li>
+              <li><Link href="/contact" className="hover:text-primary">Contact Us</Link></li>
+              <li><Link href="/faq" className="hover:text-primary">FAQ</Link></li>
+              <li><Link href="/shipping" className="hover:text-primary">Shipping & Returns</Link></li>
+              <li><Link href="/account" className="hover:text-primary">Track Order</Link></li>
             </ul>
           </div>
           <div>
             <h3 className="font-semibold mb-4">Company</h3>
             <ul className="space-y-2 text-sm">
-              <li><Link href="#" className="hover:text-primary">About Us</Link></li>
+              <li><Link href="/about" className="hover:text-primary">About Us</Link></li>
               <li><Link href="#" className="hover:text-primary">Careers</Link></li>
-              <li><Link href="#" className="hover:text-primary">Privacy Policy</Link></li>
-              <li><Link href="#" className="hover:text-primary">Terms of Service</Link></li>
+              <li><Link href="/privacy" className="hover:text-primary">Privacy Policy</Link></li>
+              <li><Link href="/terms" className="hover:text-primary">Terms of Service</Link></li>
             </ul>
           </div>
         </div>

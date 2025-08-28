@@ -80,7 +80,7 @@ export const orders: Order[] = [
     status: 'Cancelled',
     total: 12.50,
     items: [
-      { name: 'Magic Wand Refills', image: 'https://picsum.photos/seed/wand/100/100', quantity: 1 },
+      { name: 'Toilet Wand Refills', image: 'https://picsum.photos/seed/wand/100/100', quantity: 1 },
     ],
   },
 ];
