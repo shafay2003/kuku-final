@@ -17,16 +17,16 @@ export const products: Product[] = [
   },
   {
     id: 10,
-    name: 'Magic Wand Refills',
+    name: 'Toilet Wand Refills',
     price: 12.50,
-    description: 'A pack of 3 magic wand refills, compatible with all standard enchanted wands. Infused with pure unicorn hair for extra sparkle.',
-    category: 'Novelty',
-    images: ['https://picsum.photos/seed/wand/1000/1000', 'https://picsum.photos/seed/wand2/1000/1000'],
+    description: 'Disposable toilet cleaning wand refills. Keep your toilet bowl sparkling clean with these easy-to-use replacement heads.',
+    category: 'Household',
+    images: ['https://storage.googleapis.com/aip-dev-demos-internal-testing-gcp-us-central1/studio-agent-images/1723145889370_0.jpeg'],
     rating: 4.9,
     reviewCount: 500,
     createdAt: '2024-02-28T14:00:00Z',
     reviews: [
-        { id: 5, author: 'WizardingWorldFan', rating: 5, title: 'So sparkly!', comment: 'These refills make my spells look amazing. 10/10 would buy again.', createdAt: '2024-03-01T10:00:00Z' }
+        { id: 5, author: 'CleanFreak', rating: 5, title: 'So convenient!', comment: 'These make toilet cleaning so much less of a chore. 10/10 would buy again.', createdAt: '2024-03-01T10:00:00Z' }
     ],
   },
   {
