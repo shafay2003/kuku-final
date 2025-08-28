@@ -22,10 +22,10 @@ export default function Footer() {
           <div>
             <h3 className="font-semibold mb-4">Shop</h3>
             <ul className="space-y-2 text-sm">
-              <li><Link href="/shop" className="hover:text-primary">New Arrivals</Link></li>
-              <li><Link href="/shop" className="hover:text-primary">Best Sellers</Link></li>
+              <li><Link href="/shop" className="hover:text-primary">All Products</Link></li>
               <li><Link href="/shop" className="hover:text-primary">Kitchen</Link></li>
-              <li><Link href="/shop" className="hover:text-primary">Novelty</Link></li>
+              <li><Link href="/shop" className="hover:text-primary">Household</Link></li>
+              <li><Link href="/shop" className="hover:text-primary">Audio Equipment</Link></li>
             </ul>
           </div>
           <div>
@@ -41,7 +41,6 @@ export default function Footer() {
             <h3 className="font-semibold mb-4">Company</h3>
             <ul className="space-y-2 text-sm">
               <li><Link href="/about" className="hover:text-primary">About Us</Link></li>
-              <li><Link href="#" className="hover:text-primary">Careers</Link></li>
               <li><Link href="/privacy" className="hover:text-primary">Privacy Policy</Link></li>
               <li><Link href="/terms" className="hover:text-primary">Terms of Service</Link></li>
             </ul>

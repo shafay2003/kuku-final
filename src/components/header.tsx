@@ -19,6 +19,7 @@ import {
   SheetTitle,
   SheetTrigger,
   SheetFooter,
+  SheetClose,
 } from '@/components/ui/sheet';
 import { useCart } from '@/context/cart-context';
 import { useWishlist } from '@/context/wishlist-context';
@@ -112,7 +113,11 @@ export default function Header() {
                     </div>
                     <p className="mt-0.5 text-sm text-muted-foreground">Shipping and taxes calculated at checkout.</p>
                     <div className="mt-6">
-                      <Button className="w-full" size="lg" style={{ backgroundColor: 'var(--accent)', color: 'var(--accent-foreground)' }}>Checkout</Button>
+                      <SheetClose asChild>
+                        <Link href="/checkout" className="w-full">
+                           <Button className="w-full" size="lg" style={{ backgroundColor: 'var(--accent)', color: 'var(--accent-foreground)' }}>Checkout</Button>
+                        </Link>
+                      </SheetClose>
                     </div>
                   </div>
                 </SheetFooter>

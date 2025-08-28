@@ -1,6 +1,6 @@
 'use client';
 
-import { createContext, useContext, useState, ReactNode } from 'react';
+import { createContext, useContext, useState, ReactNode, useEffect } from 'react';
 import type { Product } from '@/lib/types';
 import { useToast } from '@/hooks/use-toast';
 
@@ -17,6 +17,18 @@ const WishlistContext = createContext<WishlistContextType | undefined>(undefined
 export function WishlistProvider({ children }: { children: ReactNode }) {
   const [wishlistItems, setWishlistItems] = useState<Product[]>([]);
   const { toast } = useToast();
+
+  useEffect(() => {
+    const storedWishlist = localStorage.getItem('kuku-wishlist');
+    if (storedWishlist) {
+      setWishlistItems(JSON.parse(storedWishlist));
+    }
+  }, []);
+
+  useEffect(() => {
+    localStorage.setItem('kuku-wishlist', JSON.stringify(wishlistItems));
+  }, [wishlistItems]);
+
 
   const isInWishlist = (productId: number) => {
     return wishlistItems.some((item) => item.id === productId);
