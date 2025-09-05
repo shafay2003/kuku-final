@@ -38,7 +38,7 @@ export default function Home() {
     <>
       <section className="relative bg-primary/10 py-20 md:py-32">
         <div className="container mx-auto px-4 text-center">
-          <h1 className="text-4xl md:text-6xl font-bold tracking-tight text-primary">Welcome to KukuStore</h1>
+          <h1 className="text-4xl md:text-6xl font-bold tracking-tight text-primary">Welcome to KUKU ESTORE</h1>
           <p className="mt-4 max-w-2xl mx-auto text-lg text-foreground/80">
             Your one-stop shop for everything you need. Discover our curated collection of high-quality products.
           </p>

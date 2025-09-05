@@ -6,7 +6,7 @@ import Footer from '@/components/footer';
 import { Toaster } from '@/components/ui/toaster';
 
 export const metadata: Metadata = {
-  title: 'KukuStore',
+  title: 'KUKU ESTORE',
   description: 'A modern e-commerce storefront.',
 };
 

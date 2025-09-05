@@ -15,6 +15,7 @@ import { useCart } from '@/context/cart-context';
 import { useWishlist } from '@/context/wishlist-context';
 import { cn } from '@/lib/utils';
 import { useToast } from '@/hooks/use-toast';
+import { useState } from 'react';
 
 export default function ProductDetailPage({ params }: { params: Promise<{ id: string }> }) {
   const { id } = use(params);
@@ -22,6 +23,8 @@ export default function ProductDetailPage({ params }: { params: Promise<{ id: st
   const { addToCart } = useCart();
   const { addToWishlist, removeFromWishlist, isInWishlist } = useWishlist();
   const { toast } = useToast();
+  const [reviews, setReviews] = useState(product.reviews);
+  const [selectedRating, setSelectedRating] = useState(0);
 
   if (!product) {
     notFound();
@@ -29,11 +32,24 @@ export default function ProductDetailPage({ params }: { params: Promise<{ id: st
   
   const handleReviewSubmit = (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
+    const form = e.target as HTMLFormElement;
+    const comment = form.elements.namedItem('comment')?.value;
+    if (!selectedRating || !comment) return;
+    const newReview = {
+      id: Date.now(),
+      author: 'Anonymous',
+      rating: selectedRating,
+      title: 'User Review',
+      comment,
+      createdAt: new Date().toISOString(),
+    };
+    setReviews([newReview, ...reviews]);
     toast({
       title: 'Review Submitted',
       description: 'Thank you for your feedback!',
     });
-    (e.target as HTMLFormElement).reset();
+    setSelectedRating(0);
+    form.reset();
   };
 
   const handleWishlistToggle = (e: React.MouseEvent) => {
@@ -96,7 +112,7 @@ export default function ProductDetailPage({ params }: { params: Promise<{ id: st
         <h2 className="text-3xl font-bold mb-8">Customer Reviews</h2>
         <div className="grid md:grid-cols-2 gap-8">
           <div className="space-y-6">
-            {product.reviews.map((review) => (
+            {reviews.map((review) => (
               <Card key={review.id}>
                 <CardHeader>
                   <div className="flex justify-between items-start">
@@ -112,7 +128,7 @@ export default function ProductDetailPage({ params }: { params: Promise<{ id: st
                 </CardContent>
               </Card>
             ))}
-            {product.reviews.length === 0 && <p className="text-muted-foreground">No reviews yet. Be the first!</p>}
+            {reviews.length === 0 && <p className="text-muted-foreground">No reviews yet. Be the first!</p>}
           </div>
 
           <div>
@@ -125,10 +141,17 @@ export default function ProductDetailPage({ params }: { params: Promise<{ id: st
                   <div>
                     <label className="font-medium">Rating</label>
                     <div className="flex items-center mt-1">
-                      {[...Array(5)].map((_, i) => <Star key={i} className="w-6 h-6 text-gray-300 cursor-pointer hover:text-yellow-400" />)}
+                      {[...Array(5)].map((_, i) => (
+                        <Star
+                          key={i}
+                          className={`w-6 h-6 cursor-pointer ${selectedRating > i ? 'text-yellow-400 fill-current' : 'text-gray-300'}`}
+                          onClick={() => setSelectedRating(i + 1)}
+                          fill={selectedRating > i ? 'currentColor' : 'none'}
+                        />
+                      ))}
                     </div>
                   </div>
-                  <Textarea placeholder="Share your thoughts..." rows={5} required />
+                  <Textarea name="comment" placeholder="Share your thoughts..." rows={5} required />
                   <Button type="submit" className="w-full">Submit Review</Button>
                 </form>
               </CardContent>

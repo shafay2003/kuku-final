@@ -12,7 +12,7 @@ export default function PrivacyPolicyPage() {
         </CardHeader>
         <CardContent className="space-y-4 text-muted-foreground">
           <p>
-            This Privacy Policy describes how your personal information is collected, used, and shared when you visit or make a purchase from KukuStore.
+            This Privacy Policy describes how your personal information is collected, used, and shared when you visit or make a purchase from KUKU ESTORE.
           </p>
           <h2 className="text-xl font-semibold text-foreground pt-4">Personal Information We Collect</h2>
           <p>

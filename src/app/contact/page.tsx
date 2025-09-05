@@ -22,21 +22,21 @@ export default function ContactPage() {
                 <MapPin className="h-6 w-6 text-primary mt-1" />
                 <div>
                   <h3 className="font-semibold">Our Address</h3>
-                  <p className="text-muted-foreground">123 Kuku Street, Suite 100<br />Fictional City, FS 12345</p>
+                  <p className="text-muted-foreground">5900 Balcones Drive Ste 21053<br />Austin, TX 78731</p>
                 </div>
               </div>
               <div className="flex items-start space-x-4">
                 <Mail className="h-6 w-6 text-primary mt-1" />
                 <div>
                   <h3 className="font-semibold">Email Us</h3>
-                  <p className="text-muted-foreground">contact@kukustore.com</p>
+                  <p className="text-muted-foreground">contact@kukuestore.com</p>
                 </div>
               </div>
               <div className="flex items-start space-x-4">
                 <Phone className="h-6 w-6 text-primary mt-1" />
                 <div>
                   <h3 className="font-semibold">Call Us</h3>
-                  <p className="text-muted-foreground">(123) 456-7890</p>
+                  <p className="text-muted-foreground">+1 737-304-4910</p>
                 </div>
               </div>
             </CardContent>

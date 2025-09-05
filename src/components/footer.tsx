@@ -10,7 +10,7 @@ export default function Footer() {
           <div className="flex flex-col space-y-4">
             <Link href="/" className="flex items-center space-x-2">
               <ShoppingBag className="h-6 w-6 text-primary" />
-              <span className="font-bold text-lg">KukuStore</span>
+              <span className="font-bold text-lg">KUKU ESTORE</span>
             </Link>
             <p className="text-sm">Your one-stop shop for everything you need.</p>
             <div className="flex space-x-2">
@@ -47,7 +47,7 @@ export default function Footer() {
           </div>
         </div>
         <div className="mt-8 border-t border-border pt-6 text-center text-sm">
-          <p>&copy; {new Date().getFullYear()} KukuStore. All rights reserved.</p>
+          <p>&copy; {new Date().getFullYear()} KUKU ESTORE. All rights reserved.</p>
         </div>
       </div>
     </footer>

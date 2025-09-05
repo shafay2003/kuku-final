@@ -20,7 +20,7 @@ export default function TermsOfServicePage() {
           </p>
           <h2 className="text-xl font-semibold text-foreground pt-4">Intellectual Property</h2>
           <p>
-            The Service and its original content, features, and functionality are and will remain the exclusive property of KukuStore and its licensors.
+            The Service and its original content, features, and functionality are and will remain the exclusive property of KUKU ESTORE and its licensors.
           </p>
         </CardContent>
       </Card>
